@@ -1,7 +1,7 @@
 === LeDownLinks ===
 
 Contributors: laobuluo
-Donate link: https://www.lezaiyun.com/
+Donate link: https://www.laojiang.me/
 Tags: WordPress多文件下载
 Requires at least: 4.5.0
 Tested up to: 6.7.2
@@ -19,7 +19,7 @@ LeDownLinks，一款适合用于WordPress内容页的多下载渠道插件。（
 * 最多可以添加四个下载渠道。
 * 自定义下载按钮样式。
 * 自定义下载文件名称。
-* 插件安装和介绍：https://www.lezaiyun.com/872.html
+* 插件安装和介绍：https://www.laojiang.me/6090.html
 
 ## 网站支持
 

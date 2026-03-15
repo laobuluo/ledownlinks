@@ -1,11 +1,11 @@
 <?php
 /*
 Plugin Name: LeDownLinks
-Plugin URI: https://www.lezaiyun.com/872.html
+Plugin URI: https://www.laojiang.me/6090.html
 Description: WordPress自定义下载按钮到文章页底部。公众号：老蒋朋友圈。
 Version: 1.0
 Author: 老蒋和他的伙伴们
-Author URI: https://www.lezaiyun.com/
+Author URI: https://www.laojiang.me
 Requires PHP: 7.0
 */
 

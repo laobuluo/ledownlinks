@@ -37,7 +37,7 @@ function ledownlinks_settings_init() {
 
 // 添加缺失的回调函数
 function ledownlinks_styles_section_callback() {
-    echo '<p>在这里设置每个按钮的 CSS 样式。你可以为每个按钮单独设置样式。<a href="https://www.lezaiyun.com/872.html">插件介绍</a>（公众号：老蒋朋友圈）</p>';
+    echo '<p>在这里设置每个按钮的 CSS 样式。你可以为每个按钮单独设置样式。<a href="https://www.laojiang.me/6090.html">插件介绍</a>（公众号：老蒋朋友圈）</p>';
 }
 
 function ledownlinks_button_style_render($args) {
